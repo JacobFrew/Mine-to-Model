@@ -64,13 +64,13 @@ def num(v):
 # ---------------------------------------------------------------- schedule guard
 
 def should_run(now_pacific, previous):
-    """GitHub cron runs in UTC, so the workflow fires at 13:00 and 14:00 UTC.
-    Only the run that lands in the 6am Pacific hour does the work (PDT or PST),
-    and never twice on the same Pacific date."""
+    """GitHub cron runs in UTC, so the workflow fires twice each morning to cover
+    PDT and PST. GitHub can start scheduled runs hours late, so the first run at
+    or after 6am Pacific does the work, and never twice on the same Pacific date."""
     if os.environ.get("MTM_FORCE") == "1" or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
         return True
-    if now_pacific.hour != RUN_HOUR_PACIFIC:
-        log(f"It's {now_pacific:%H:%M} Pacific, not the 6am hour. Skipping this run.")
+    if now_pacific.hour < RUN_HOUR_PACIFIC:
+        log(f"It's {now_pacific:%H:%M} Pacific, before 6am. Skipping this run.")
         return False
     if previous and previous.get("asof") == now_pacific.date().isoformat() and previous.get("source", "").startswith(("Yahoo", "Financial")):
         log("Already updated today. Skipping.")

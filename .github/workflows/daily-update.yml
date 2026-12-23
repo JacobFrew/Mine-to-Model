@@ -4,9 +4,10 @@ on:
   schedule:
     # GitHub schedules run on UTC time. These two times cover 6am Pacific in
     # both summer (PDT = 13:00 UTC) and winter (PST = 14:00 UTC). The script
-    # skips whichever run isn't in the 6am Pacific hour.
-    - cron: "0 13 * * *"
-    - cron: "0 14 * * *"
+    # updates on the first run at or after 6am Pacific and skips the other one.
+    # Minute 17 avoids GitHub's busy start-of-the-hour queue.
+    - cron: "17 13 * * *"
+    - cron: "17 14 * * *"
   workflow_dispatch: {}   # adds a "Run workflow" button for manual updates
 
 permissions:
