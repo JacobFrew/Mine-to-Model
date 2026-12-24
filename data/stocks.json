@@ -1,27 +1,27 @@
 {
- "asof": "2026-12-23",
- "asof_label": "Dec 23, 2026, 9:21am Pacific",
- "asof_short": "Dec 23",
+ "asof": "2026-12-24",
+ "asof_label": "Dec 24, 2026, 11:31am Pacific",
+ "asof_short": "Dec 24",
  "source": "Yahoo Finance",
  "stocks": {
   "cameco": {
    "symbol": "CCJ",
-   "px": 67.405,
-   "chg1d": 1.07,
-   "avg": 114.0361,
-   "lo": 81.5775,
-   "hi": 167.7147,
+   "px": 67.65,
+   "chg1d": -0.07,
+   "avg": 114.1856,
+   "lo": 81.6844,
+   "hi": 167.9344,
    "n": 8,
    "rating": "Buy",
-   "fpe": 40.2084,
+   "fpe": 40.3545,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "uec": {
    "symbol": "UEC",
-   "px": 5.705,
-   "chg1d": 2.42,
+   "px": 5.95,
+   "chg1d": 2.94,
    "avg": 12.5046,
    "lo": 7.0,
    "hi": 22.5,
@@ -30,54 +30,54 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "bhp": {
    "symbol": "BHP",
-   "px": 76.02,
-   "chg1d": 1.66,
+   "px": 76.24,
+   "chg1d": -0.09,
    "avg": 78.0714,
    "lo": 67.0,
    "hi": 91.0,
    "n": 7,
    "rating": "Buy",
-   "fpe": 15.7865,
+   "fpe": 15.8322,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "sols": {
    "symbol": "SOLS",
-   "px": 71.39,
-   "chg1d": -0.81,
+   "px": 71.93,
+   "chg1d": 0.18,
    "avg": 80.6,
    "lo": 73.0,
    "hi": 95.0,
    "n": 10,
    "rating": "Buy",
-   "fpe": 21.3704,
+   "fpe": 21.5321,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "centrus": {
    "symbol": "LEU",
-   "px": 76.855,
-   "chg1d": -0.65,
+   "px": 79.67,
+   "chg1d": 0.23,
    "avg": 152.7381,
    "lo": 66.5,
    "hi": 300.0,
    "n": 21,
    "rating": "Buy",
-   "fpe": 17.3747,
+   "fpe": 18.0111,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "aspi": {
    "symbol": "ASPI",
-   "px": 2.83,
-   "chg1d": 0.35,
+   "px": 2.64,
+   "chg1d": -4.86,
    "avg": 7.0,
    "lo": 5.0,
    "hi": 11.0,
@@ -86,82 +86,82 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "bwxt": {
    "symbol": "BWXT",
-   "px": 139.195,
-   "chg1d": 1.2,
+   "px": 141.05,
+   "chg1d": -0.18,
    "avg": 194.5093,
    "lo": 132.64,
    "hi": 250.0,
    "n": 15,
    "rating": "Buy",
-   "fpe": 26.6987,
+   "fpe": 27.0545,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "constellation": {
    "symbol": "CEG",
-   "px": 279.49,
-   "chg1d": -0.11,
+   "px": 280.655,
+   "chg1d": -0.36,
    "avg": 334.4517,
    "lo": 238.0,
    "hi": 400.0,
    "n": 24,
    "rating": "Buy",
-   "fpe": 20.888,
+   "fpe": 20.9721,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "vistra": {
    "symbol": "VST",
-   "px": 148.47,
-   "chg1d": 0.17,
+   "px": 148.74,
+   "chg1d": 0.55,
    "avg": 198.9217,
    "lo": 109.0,
    "hi": 270.0,
    "n": 23,
    "rating": "Strong Buy",
-   "fpe": 15.097,
+   "fpe": 15.1245,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "talen": {
    "symbol": "TLN",
-   "px": 432.0,
-   "chg1d": 2.49,
+   "px": 439.32,
+   "chg1d": 0.41,
    "avg": 464.4,
    "lo": 307.0,
    "hi": 560.0,
    "n": 20,
    "rating": "Strong Buy",
-   "fpe": 13.4245,
+   "fpe": 13.652,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "nextera": {
    "symbol": "NEE",
-   "px": 83.545,
-   "chg1d": 0.61,
+   "px": 83.95,
+   "chg1d": 0.5,
    "avg": 95.0474,
    "lo": 57.0,
    "hi": 115.0,
    "n": 19,
    "rating": "Buy",
-   "fpe": 19.1195,
+   "fpe": 19.2065,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "xenergy": {
    "symbol": "XE",
-   "px": 9.83,
-   "chg1d": -0.1,
+   "px": 10.75,
+   "chg1d": 7.39,
    "avg": 20.45,
    "lo": 9.0,
    "hi": 42.0,
@@ -170,12 +170,12 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "oklo": {
    "symbol": "OKLO",
-   "px": 20.15,
-   "chg1d": -1.18,
+   "px": 20.72,
+   "chg1d": 1.17,
    "avg": 46.7826,
    "lo": 12.0,
    "hi": 100.0,
@@ -184,222 +184,222 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "tsmc": {
    "symbol": "TSM",
-   "px": 344.34,
-   "chg1d": -0.79,
+   "px": 348.11,
+   "chg1d": -0.5,
    "avg": 592.093,
    "lo": 440.0,
    "hi": 1000.0,
    "n": 20,
    "rating": "Strong Buy",
-   "fpe": 14.7,
+   "fpe": 14.8609,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "skhynix": {
    "symbol": "SKHY",
-   "px": 124.59,
-   "chg1d": -0.6,
+   "px": 124.43,
+   "chg1d": -2.4,
    "avg": 238.1429,
    "lo": 129.0,
    "hi": 400.0,
    "n": 14,
    "rating": "Strong Buy",
-   "fpe": 3.1331,
+   "fpe": 3.129,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "micron": {
    "symbol": "MU",
-   "px": 763.83,
-   "chg1d": -1.3,
+   "px": 760.19,
+   "chg1d": -1.41,
    "avg": 1287.3696,
    "lo": 361.0,
    "hi": 3000.0,
    "n": 46,
    "rating": "Strong Buy",
-   "fpe": 3.7126,
+   "fpe": 3.6949,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "nvidia": {
    "symbol": "NVDA",
-   "px": 136.01,
-   "chg1d": 0.8,
-   "avg": 231.211,
+   "px": 141.83,
+   "chg1d": 0.72,
+   "avg": 233.3939,
    "lo": 135.0,
-   "hi": 350.0,
-   "n": 58,
+   "hi": 360.0,
+   "n": 59,
    "rating": "Buy",
-   "fpe": 8.1823,
+   "fpe": 8.5231,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "amd": {
    "symbol": "AMD",
-   "px": 473.655,
-   "chg1d": -0.42,
+   "px": 481.1,
+   "chg1d": -1.34,
    "avg": 643.3347,
    "lo": 500.0,
    "hi": 1250.0,
    "n": 49,
    "rating": "Strong Buy",
-   "fpe": 26.9028,
+   "fpe": 27.2723,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "broadcom": {
    "symbol": "AVGO",
-   "px": 395.2584,
-   "chg1d": 1.62,
+   "px": 398.38,
+   "chg1d": -0.32,
    "avg": 502.0651,
    "lo": 350.0,
    "hi": 690.0,
    "n": 47,
    "rating": "Strong Buy",
-   "fpe": 12.8295,
+   "fpe": 12.9308,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "marvell": {
    "symbol": "MRVL",
-   "px": 160.045,
-   "chg1d": -0.92,
+   "px": 160.61,
+   "chg1d": -2.41,
    "avg": 254.8569,
    "lo": 145.0,
    "hi": 370.0,
    "n": 38,
    "rating": "Strong Buy",
-   "fpe": 18.4952,
+   "fpe": 18.5336,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "dell": {
    "symbol": "DELL",
-   "px": 351.5,
-   "chg1d": 0.8,
+   "px": 369.71,
+   "chg1d": 2.48,
    "avg": 474.6538,
    "lo": 325.0,
    "hi": 700.0,
    "n": 26,
    "rating": "Buy",
-   "fpe": 10.063,
+   "fpe": 10.5843,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "supermicro": {
    "symbol": "SMCI",
-   "px": 26.485,
-   "chg1d": 1.94,
+   "px": 27.68,
+   "chg1d": 1.02,
    "avg": 43.0667,
    "lo": 18.0,
    "hi": 65.0,
    "n": 15,
    "rating": "Hold",
-   "fpe": 3.8135,
+   "fpe": 3.9856,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "gevernova": {
    "symbol": "GEV",
-   "px": 803.33,
-   "chg1d": 0.52,
+   "px": 813.74,
+   "chg1d": -0.13,
    "avg": 1097.464,
    "lo": 498.0,
    "hi": 1400.0,
    "n": 33,
    "rating": "Buy",
-   "fpe": 30.4001,
+   "fpe": 30.6789,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "eaton": {
    "symbol": "ETN",
-   "px": 330.23,
-   "chg1d": 0.24,
+   "px": 335.28,
+   "chg1d": -0.18,
    "avg": 436.4615,
    "lo": 333.0,
    "hi": 556.0,
    "n": 26,
    "rating": "Buy",
-   "fpe": 20.185,
+   "fpe": 20.4937,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "vertiv": {
    "symbol": "VRT",
-   "px": 181.395,
-   "chg1d": -0.17,
+   "px": 185.55,
+   "chg1d": -0.76,
    "avg": 306.886,
    "lo": 190.0,
    "hi": 416.0,
    "n": 30,
    "rating": "Strong Buy",
-   "fpe": 18.3712,
+   "fpe": 18.6885,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "peabody": {
    "symbol": "BTU",
-   "px": 16.81,
-   "chg1d": 2.06,
+   "px": 16.94,
+   "chg1d": 0.36,
    "avg": 22.6667,
    "lo": 16.0,
    "hi": 26.0,
    "n": 6,
    "rating": "Strong Buy",
-   "fpe": 18.0108,
+   "fpe": 18.1501,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "core": {
    "symbol": "CNR",
-   "px": 80.155,
-   "chg1d": 0.55,
+   "px": 80.88,
+   "chg1d": 0.15,
    "avg": 101.75,
    "lo": 90.0,
    "hi": 110.0,
    "n": 4,
    "rating": "Strong Buy",
-   "fpe": 13.6318,
+   "fpe": 13.7551,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "oracle": {
    "symbol": "ORCL",
-   "px": 116.94,
-   "chg1d": -0.95,
+   "px": 120.04,
+   "chg1d": 1.88,
    "avg": 204.2527,
    "lo": 100.0,
    "hi": 400.0,
    "n": 41,
    "rating": "Strong Buy",
-   "fpe": 10.7596,
+   "fpe": 11.0448,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "coreweave": {
    "symbol": "CRWV",
-   "px": 52.89,
-   "chg1d": 1.19,
+   "px": 57.05,
+   "chg1d": 2.35,
    "avg": 105.6829,
    "lo": 39.0,
    "hi": 268.0,
@@ -408,12 +408,12 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "nebius": {
    "symbol": "NBIS",
-   "px": 92.59,
-   "chg1d": -0.47,
+   "px": 95.17,
+   "chg1d": -0.15,
    "avg": 218.2727,
    "lo": 84.0,
    "hi": 380.0,
@@ -422,26 +422,26 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "iren": {
    "symbol": "IREN",
-   "px": 12.122,
-   "chg1d": -1.77,
+   "px": 13.74,
+   "chg1d": 8.62,
    "avg": 48.1457,
    "lo": 20.0,
    "hi": 80.0,
    "n": 21,
    "rating": "Buy",
-   "fpe": 26.9378,
+   "fpe": 50.8889,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "apld": {
    "symbol": "APLD",
-   "px": 10.675,
-   "chg1d": -0.05,
+   "px": 11.76,
+   "chg1d": 1.55,
    "avg": 49.1176,
    "lo": 17.0,
    "hi": 93.0,
@@ -450,385 +450,385 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "equinix": {
    "symbol": "EQIX",
-   "px": 1059.68,
-   "chg1d": 0.5,
+   "px": 1072.96,
+   "chg1d": 1.04,
    "avg": 1230.4375,
    "lo": 1100.0,
    "hi": 1380.0,
    "n": 32,
    "rating": "Strong Buy",
-   "fpe": 52.0259,
+   "fpe": 52.476,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "dlr": {
    "symbol": "DLR",
-   "px": 172.83,
-   "chg1d": 1.01,
+   "px": 174.65,
+   "chg1d": 0.51,
    "avg": 221.9091,
    "lo": 190.0,
    "hi": 250.0,
    "n": 33,
    "rating": "Strong Buy",
-   "fpe": 57.8299,
+   "fpe": 58.4389,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "spacex": {
    "symbol": "SPCX",
-   "px": 156.92,
-   "chg1d": 4.37,
+   "px": 155.15,
+   "chg1d": 0.15,
    "avg": 252.233,
    "lo": 70.0,
    "hi": 800.0,
    "n": 40,
    "rating": "Buy",
-   "fpe": 47.1424,
+   "fpe": 56.576,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "echostar": {
    "symbol": "ECHO",
-   "px": 102.99,
-   "chg1d": 2.5,
+   "px": 102.89,
+   "chg1d": -0.16,
    "avg": 141.1818,
    "lo": 118.0,
    "hi": 207.0,
    "n": 11,
    "rating": "Strong Buy",
-   "fpe": 6.0006,
+   "fpe": 5.9948,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "caterpillar": {
    "symbol": "CAT",
-   "px": 576.145,
-   "chg1d": 0.32,
+   "px": 588.78,
+   "chg1d": 0.41,
    "avg": 774.7604,
    "lo": 575.0,
    "hi": 1013.0,
    "n": 26,
    "rating": "Buy",
-   "fpe": 17.8983,
+   "fpe": 18.2909,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "tesla": {
    "symbol": "TSLA",
-   "px": 391.2,
-   "chg1d": -0.24,
+   "px": 393.52,
+   "chg1d": -0.13,
    "avg": 407.3733,
    "lo": 128.11,
    "hi": 600.0,
    "n": 43,
    "rating": "Buy",
-   "fpe": 181.5937,
+   "fpe": 181.7653,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "arista": {
    "symbol": "ANET",
-   "px": 229.4875,
-   "chg1d": 1.41,
+   "px": 234.54,
+   "chg1d": 1.17,
    "avg": 249.6466,
    "lo": 201.73,
    "hi": 305.0,
    "n": 29,
    "rating": "Strong Buy",
-   "fpe": 37.8334,
+   "fpe": 38.6664,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "credo": {
    "symbol": "CRDO",
-   "px": 92.72,
-   "chg1d": -0.63,
+   "px": 94.15,
+   "chg1d": -2.93,
    "avg": 197.0124,
    "lo": 105.0,
    "hi": 310.0,
    "n": 21,
    "rating": "Strong Buy",
-   "fpe": 9.387,
+   "fpe": 9.5318,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "coherent": {
    "symbol": "COHR",
-   "px": 252.275,
-   "chg1d": 1.47,
+   "px": 257.4,
+   "chg1d": -1.65,
    "avg": 368.9601,
    "lo": 228.0,
    "hi": 524.9623,
    "n": 26,
    "rating": "Strong Buy",
-   "fpe": 15.9788,
+   "fpe": 16.3034,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "lumentum": {
    "symbol": "LITE",
-   "px": 629.27,
-   "chg1d": -0.57,
+   "px": 632.33,
+   "chg1d": -1.81,
    "avg": 1027.074,
    "lo": 638.0,
    "hi": 1400.0,
    "n": 25,
    "rating": "Buy",
-   "fpe": 15.6684,
+   "fpe": 15.7704,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "corning": {
    "symbol": "GLW",
-   "px": 106.885,
-   "chg1d": -0.1,
+   "px": 107.11,
+   "chg1d": -1.82,
    "avg": 169.9444,
    "lo": 120.0,
    "hi": 220.0,
    "n": 18,
    "rating": "Strong Buy",
-   "fpe": 23.4877,
+   "fpe": 23.5345,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "astera": {
    "symbol": "ALAB",
-   "px": 205.22,
-   "chg1d": -1.51,
+   "px": 207.05,
+   "chg1d": -2.32,
    "avg": 326.3011,
    "lo": 200.0,
    "hi": 465.0,
    "n": 24,
    "rating": "Buy",
-   "fpe": 28.2634,
+   "fpe": 28.6223,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "eqt": {
    "symbol": "EQT",
-   "px": 48.17,
-   "chg1d": -0.48,
+   "px": 48.75,
+   "chg1d": 1.06,
    "avg": 64.9583,
    "lo": 52.0,
    "hi": 77.0,
    "n": 24,
    "rating": "Buy",
-   "fpe": 15.2856,
+   "fpe": 15.4697,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "williams": {
    "symbol": "WMB",
-   "px": 73.865,
-   "chg1d": 0.4,
+   "px": 74.81,
+   "chg1d": 1.33,
    "avg": 87.3333,
    "lo": 75.0,
    "hi": 104.0,
    "n": 24,
    "rating": "Strong Buy",
-   "fpe": 29.0608,
+   "fpe": 29.5853,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "dominion": {
    "symbol": "D",
-   "px": 66.665,
-   "chg1d": 0.73,
+   "px": 66.98,
+   "chg1d": 0.51,
    "avg": 70.9167,
    "lo": 65.0,
    "hi": 87.0,
    "n": 12,
    "rating": "Buy",
-   "fpe": 17.4554,
+   "fpe": 17.5269,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "southern": {
    "symbol": "SO",
-   "px": 93.375,
-   "chg1d": 0.61,
+   "px": 94.38,
+   "chg1d": 1.02,
    "avg": 98.75,
    "lo": 80.0,
    "hi": 115.0,
    "n": 20,
    "rating": "Hold",
-   "fpe": 18.8482,
+   "fpe": 19.051,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "entergy": {
    "symbol": "ETR",
-   "px": 104.96,
-   "chg1d": 0.57,
+   "px": 106.73,
+   "chg1d": 1.24,
    "avg": 122.9048,
    "lo": 93.0,
    "hi": 132.0,
    "n": 21,
    "rating": "Buy",
-   "fpe": 20.5319,
+   "fpe": 20.8782,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "aep": {
    "symbol": "AEP",
-   "px": 125.24,
-   "chg1d": 0.34,
+   "px": 126.73,
+   "chg1d": 1.01,
    "avg": 141.8637,
    "lo": 119.0,
    "hi": 154.0,
    "n": 22,
    "rating": "Buy",
-   "fpe": 18.1405,
+   "fpe": 18.3493,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "fcx": {
    "symbol": "FCX",
-   "px": 50.805,
-   "chg1d": 0.01,
+   "px": 51.18,
+   "chg1d": -0.68,
    "avg": 73.6773,
    "lo": 33.0,
    "hi": 90.0,
    "n": 22,
    "rating": "Buy",
-   "fpe": 12.4974,
+   "fpe": 12.5897,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "mp": {
    "symbol": "MP",
-   "px": 44.69,
-   "chg1d": 9.45,
+   "px": 41.56,
+   "chg1d": 3.69,
    "avg": 62.9375,
    "lo": 40.0,
    "hi": 100.0,
    "n": 16,
    "rating": "Strong Buy",
-   "fpe": 161.359,
+   "fpe": 150.0578,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "asml": {
    "symbol": "ASML",
-   "px": 1344.775,
-   "chg1d": -0.39,
-   "avg": 1964.3019,
-   "lo": 825.8327,
-   "hi": 2805.8977,
+   "px": 1344.54,
+   "chg1d": -1.5,
+   "avg": 1970.8236,
+   "lo": 828.5745,
+   "hi": 2815.2136,
    "n": 16,
    "rating": "Strong Buy",
-   "fpe": 21.0074,
+   "fpe": 21.0038,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "apple": {
    "symbol": "AAPL",
-   "px": 341.57,
-   "chg1d": 0.01,
+   "px": 345.67,
+   "chg1d": 0.95,
    "avg": 350.3321,
    "lo": 250.0,
    "hi": 425.0,
    "n": 38,
    "rating": "Buy",
-   "fpe": 32.3061,
+   "fpe": 32.6938,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "alibaba": {
    "symbol": "BABA",
-   "px": 84.625,
-   "chg1d": -0.03,
-   "avg": 153.8441,
-   "lo": 77.6645,
-   "hi": 204.3754,
+   "px": 85.29,
+   "chg1d": 0.2,
+   "avg": 154.4347,
+   "lo": 77.9626,
+   "hi": 205.1599,
    "n": 40,
    "rating": "Strong Buy",
-   "fpe": 9.3271,
+   "fpe": 9.3967,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "microsoft": {
    "symbol": "MSFT",
-   "px": 457.385,
-   "chg1d": -0.33,
+   "px": 466.63,
+   "chg1d": 1.4,
    "avg": 635.3247,
    "lo": 440.0,
    "hi": 870.0,
    "n": 54,
    "rating": "Strong Buy",
-   "fpe": 18.8785,
+   "fpe": 19.2792,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "amazon": {
    "symbol": "AMZN",
-   "px": 271.225,
-   "chg1d": -0.59,
+   "px": 274.21,
+   "chg1d": 0.35,
    "avg": 327.2036,
    "lo": 230.0,
    "hi": 405.0,
    "n": 61,
    "rating": "Strong Buy",
-   "fpe": 24.8117,
+   "fpe": 25.0847,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "google": {
    "symbol": "GOOGL",
-   "px": 288.005,
-   "chg1d": -0.66,
+   "px": 292.91,
+   "chg1d": 1.21,
    "avg": 391.7647,
    "lo": 300.0,
    "hi": 500.0,
    "n": 56,
    "rating": "Strong Buy",
-   "fpe": 18.7036,
+   "fpe": 18.9385,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "meta": {
    "symbol": "META",
-   "px": 729.995,
-   "chg1d": -0.28,
+   "px": 736.89,
+   "chg1d": 0.91,
    "avg": 840.8834,
    "lo": 685.0,
    "hi": 1050.0,
    "n": 59,
    "rating": "Strong Buy",
-   "fpe": 20.5297,
+   "fpe": 20.7236,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "kazatomprom": {
    "symbol": "KAP.L",
@@ -842,68 +842,68 @@
    "fpe": 0.0135,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "samsung": {
    "symbol": "005930.KS",
-   "px": 180800.0,
-   "chg1d": 1.06,
+   "px": 183700.0,
+   "chg1d": 1.6,
    "avg": 422388.88,
    "lo": 213000.0,
    "hi": 690000.0,
    "n": 36,
    "rating": "Strong Buy",
-   "fpe": 2.4034,
+   "fpe": 2.442,
    "currency": "KRW",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "foxconn": {
    "symbol": "2317.TW",
-   "px": 219.5,
-   "chg1d": -2.66,
+   "px": 225.0,
+   "chg1d": 2.51,
    "avg": 337.4,
    "lo": 267.0,
    "hi": 435.0,
    "n": 20,
    "rating": "Strong Buy",
-   "fpe": 8.8271,
+   "fpe": 9.0483,
    "currency": "TWD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "quanta": {
    "symbol": "2382.TW",
-   "px": 289.5,
-   "chg1d": 1.05,
+   "px": 296.0,
+   "chg1d": 2.25,
    "avg": 390.25,
    "lo": 270.0,
    "hi": 626.0,
    "n": 20,
    "rating": "Buy",
-   "fpe": 8.9595,
+   "fpe": 9.1607,
    "currency": "TWD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "wistron": {
    "symbol": "3231.TW",
-   "px": 143.5,
-   "chg1d": -3.04,
+   "px": 147.0,
+   "chg1d": 2.44,
    "avg": 287.1177,
    "lo": 175.0,
    "hi": 400.0,
    "n": 17,
    "rating": "Strong Buy",
-   "fpe": 5.0736,
+   "fpe": 5.2007,
    "currency": "TWD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "schneider": {
    "symbol": "SU.PA",
    "px": 235.85,
-   "chg1d": 1.81,
+   "chg1d": 0.0,
    "avg": 315.1804,
    "lo": 240.0,
    "hi": 370.0,
@@ -912,12 +912,12 @@
    "fpe": 18.7133,
    "currency": "EUR",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "ionq": {
    "symbol": "IONQ",
-   "px": 30.6599,
-   "chg1d": -6.24,
+   "px": 31.02,
+   "chg1d": -0.61,
    "avg": 53.4567,
    "lo": 40.0,
    "hi": 70.0,
@@ -926,12 +926,12 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "rigetti": {
    "symbol": "RGTI",
-   "px": 10.6436,
-   "chg1d": -6.55,
+   "px": 10.78,
+   "chg1d": 1.13,
    "avg": 18.4523,
    "lo": 7.12,
    "hi": 40.0,
@@ -940,12 +940,12 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "dwave": {
    "symbol": "QBTS",
-   "px": 8.8983,
-   "chg1d": -5.14,
+   "px": 9.18,
+   "chg1d": 2.4,
    "avg": 23.1318,
    "lo": 10.88,
    "hi": 35.0,
@@ -954,12 +954,12 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "qci": {
    "symbol": "QUBT",
-   "px": 5.51,
-   "chg1d": -3.67,
+   "px": 5.54,
+   "chg1d": 0.64,
    "avg": 16.6667,
    "lo": 10.0,
    "hi": 24.0,
@@ -968,12 +968,12 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "infleqtion": {
    "symbol": "INFQ",
-   "px": 9.1065,
-   "chg1d": -3.84,
+   "px": 9.36,
+   "chg1d": 2.74,
    "avg": 17.875,
    "lo": 12.0,
    "hi": 25.0,
@@ -982,12 +982,12 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "xanadu": {
    "symbol": "XNDU",
-   "px": 3.13,
-   "chg1d": -7.12,
+   "px": 3.53,
+   "chg1d": 12.42,
    "avg": 17.0,
    "lo": 10.0,
    "hi": 24.0,
@@ -996,12 +996,12 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "horizonq": {
    "symbol": "HQ",
-   "px": 9.42,
-   "chg1d": 1.78,
+   "px": 9.74,
+   "chg1d": 4.06,
    "avg": 18.5,
    "lo": 18.0,
    "hi": 19.0,
@@ -1010,12 +1010,12 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "quantinuum": {
    "symbol": "QNT",
-   "px": 62.06,
-   "chg1d": -1.43,
+   "px": 64.02,
+   "chg1d": 2.28,
    "avg": 73.0769,
    "lo": 50.0,
    "hi": 155.0,
@@ -1024,82 +1024,82 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "iqm": {
    "symbol": "IQMX",
-   "px": 13.495,
-   "chg1d": -5.83,
-   "avg": 8.4148,
-   "lo": 8.4148,
-   "hi": 8.4148,
+   "px": 13.46,
+   "chg1d": -1.17,
+   "avg": 8.4428,
+   "lo": 8.4428,
+   "hi": 8.4428,
    "n": 1,
    "rating": "Hold",
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "ibm": {
    "symbol": "IBM",
-   "px": 278.77,
-   "chg1d": -0.71,
+   "px": 284.53,
+   "chg1d": 1.59,
    "avg": 276.3538,
    "lo": 174.0,
    "hi": 345.0,
    "n": 24,
    "rating": "Buy",
-   "fpe": 21.0253,
+   "fpe": 21.4597,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "honeywell": {
    "symbol": "HON",
-   "px": 229.14,
-   "chg1d": 0.01,
+   "px": 234.48,
+   "chg1d": 1.15,
    "avg": 255.3913,
    "lo": 186.0,
    "hi": 290.0,
    "n": 23,
    "rating": "Buy",
-   "fpe": 23.2052,
+   "fpe": 23.746,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "keysight": {
    "symbol": "KEYS",
-   "px": 310.2,
-   "chg1d": -1.55,
+   "px": 307.63,
+   "chg1d": -1.67,
    "avg": 382.6667,
    "lo": 340.0,
    "hi": 440.0,
    "n": 12,
    "rating": "Buy",
-   "fpe": 17.9408,
+   "fpe": 17.7921,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "gfs": {
    "symbol": "GFS",
-   "px": 37.31,
-   "chg1d": -1.09,
+   "px": 37.66,
+   "chg1d": -1.0,
    "avg": 62.7273,
    "lo": 38.0,
    "hi": 140.0,
    "n": 22,
    "rating": "Buy",
-   "fpe": 14.4043,
+   "fpe": 14.5394,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "sealsq": {
    "symbol": "LAES",
-   "px": 2.435,
-   "chg1d": -7.06,
+   "px": 2.36,
+   "chg1d": -2.88,
    "avg": 6.375,
    "lo": 3.75,
    "hi": 9.0,
@@ -1108,12 +1108,12 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "arqit": {
    "symbol": "ARQQ",
-   "px": 17.5057,
-   "chg1d": -7.57,
+   "px": 19.27,
+   "chg1d": 9.18,
    "avg": null,
    "lo": null,
    "hi": null,
@@ -1122,54 +1122,54 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "oxinst": {
    "symbol": "OXIG",
-   "px": 2686.0,
-   "chg1d": 0.07,
+   "px": 2716.0,
+   "chg1d": 1.12,
    "avg": 3201.429,
    "lo": 2840.0,
    "hi": 3520.0,
    "n": 7,
    "rating": "Buy",
-   "fpe": 20.8892,
+   "fpe": 21.1225,
    "currency": "GBp",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "intel": {
    "symbol": "INTC",
-   "px": 56.1599,
-   "chg1d": -1.25,
+   "px": 57.07,
+   "chg1d": -1.6,
    "avg": 86.8095,
    "lo": 50.0,
    "hi": 160.0,
    "n": 42,
    "rating": "Buy",
-   "fpe": 31.3041,
+   "fpe": 31.8114,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "formfactor": {
    "symbol": "FORM",
-   "px": 74.32,
-   "chg1d": -1.0,
+   "px": 73.4,
+   "chg1d": -3.14,
    "avg": 135.2,
    "lo": 102.0,
    "hi": 175.0,
    "n": 10,
    "rating": "Buy",
-   "fpe": 17.3467,
+   "fpe": 17.132,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "qtum": {
    "symbol": "QTUM",
-   "px": 126.5355,
-   "chg1d": -1.24,
+   "px": 128.68,
+   "chg1d": 0.59,
    "avg": null,
    "lo": null,
    "hi": null,
@@ -1178,700 +1178,56 @@
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "pasqal": {
    "symbol": "PSQL",
-   "px": 5.79,
-   "chg1d": -3.5,
-   "avg": 13.5158,
-   "lo": 9.5741,
-   "hi": 16.0002,
+   "px": 6.01,
+   "chg1d": 6.18,
+   "avg": 13.5607,
+   "lo": 9.6059,
+   "hi": 16.0533,
    "n": 5,
    "rating": "Strong Buy",
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "btq": {
    "symbol": "BTQ",
-   "px": 1.355,
-   "chg1d": -3.21,
-   "avg": 5.9949,
-   "lo": 5.9949,
-   "hi": 5.9949,
+   "px": 1.41,
+   "chg1d": 0.71,
+   "avg": 6.0042,
+   "lo": 6.0042,
+   "hi": 6.0042,
    "n": 1,
    "rating": "Buy",
    "fpe": null,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   },
   "tower": {
    "symbol": "TSEM",
-   "px": 133.9,
-   "chg1d": 0.03,
+   "px": 133.07,
+   "chg1d": -3.71,
    "avg": 262.2,
    "lo": 190.0,
    "hi": 335.0,
    "n": 10,
    "rating": "Strong Buy",
-   "fpe": 19.1176,
+   "fpe": 18.9991,
    "currency": "USD",
    "stale": false,
-   "date_short": "Dec 23"
+   "date_short": "Dec 24"
   }
  },
  "changes": {
-  "prev_asof": "2026-10-22",
-  "prev_asof_label": "Oct 22, 2026, 6:38am Pacific",
-  "targets": [
-   {
-    "id": "aspi",
-    "symbol": "ASPI",
-    "old": 13.0,
-    "new": 7.0,
-    "pct": -46.2,
-    "currency": "USD"
-   },
-   {
-    "id": "xanadu",
-    "symbol": "XNDU",
-    "old": 28.75,
-    "new": 17.0,
-    "pct": -40.9,
-    "currency": "USD"
-   },
-   {
-    "id": "iren",
-    "symbol": "IREN",
-    "old": 77.8056,
-    "new": 48.1457,
-    "pct": -38.1,
-    "currency": "USD"
-   },
-   {
-    "id": "oklo",
-    "symbol": "OKLO",
-    "old": 73.0,
-    "new": 46.7826,
-    "pct": -35.9,
-    "currency": "USD"
-   },
-   {
-    "id": "rigetti",
-    "symbol": "RGTI",
-    "old": 28.525,
-    "new": 18.4523,
-    "pct": -35.3,
-    "currency": "USD"
-   },
-   {
-    "id": "xenergy",
-    "symbol": "XE",
-    "old": 31.375,
-    "new": 20.45,
-    "pct": -34.8,
-    "currency": "USD"
-   },
-   {
-    "id": "centrus",
-    "symbol": "LEU",
-    "old": 230.3761,
-    "new": 152.7381,
-    "pct": -33.7,
-    "currency": "USD"
-   },
-   {
-    "id": "dwave",
-    "symbol": "QBTS",
-    "old": 34.6475,
-    "new": 23.1318,
-    "pct": -33.2,
-    "currency": "USD"
-   },
-   {
-    "id": "nvidia",
-    "symbol": "NVDA",
-    "old": 328.7169,
-    "new": 231.211,
-    "pct": -29.7,
-    "currency": "USD"
-   },
-   {
-    "id": "credo",
-    "symbol": "CRDO",
-    "old": 279.0931,
-    "new": 197.0124,
-    "pct": -29.4,
-    "currency": "USD"
-   },
-   {
-    "id": "peabody",
-    "symbol": "BTU",
-    "old": 30.75,
-    "new": 22.6667,
-    "pct": -26.3,
-    "currency": "USD"
-   },
-   {
-    "id": "intel",
-    "symbol": "INTC",
-    "old": 117.1395,
-    "new": 86.8095,
-    "pct": -25.9,
-    "currency": "USD"
-   },
-   {
-    "id": "marvell",
-    "symbol": "MRVL",
-    "old": 341.6302,
-    "new": 254.8569,
-    "pct": -25.4,
-    "currency": "USD"
-   },
-   {
-    "id": "quantinuum",
-    "symbol": "QNT",
-    "old": 95.8333,
-    "new": 73.0769,
-    "pct": -23.7,
-    "currency": "USD"
-   },
-   {
-    "id": "coreweave",
-    "symbol": "CRWV",
-    "old": 138.3421,
-    "new": 105.6829,
-    "pct": -23.6,
-    "currency": "USD"
-   },
-   {
-    "id": "nebius",
-    "symbol": "NBIS",
-    "old": 281.0,
-    "new": 218.2727,
-    "pct": -22.3,
-    "currency": "USD"
-   },
-   {
-    "id": "uec",
-    "symbol": "UEC",
-    "old": 16.0273,
-    "new": 12.5046,
-    "pct": -22.0,
-    "currency": "USD"
-   },
-   {
-    "id": "apld",
-    "symbol": "APLD",
-    "old": 62.4375,
-    "new": 49.1176,
-    "pct": -21.3,
-    "currency": "USD"
-   },
-   {
-    "id": "dell",
-    "symbol": "DELL",
-    "old": 593.0,
-    "new": 474.6538,
-    "pct": -20.0,
-    "currency": "USD"
-   },
-   {
-    "id": "iqm",
-    "symbol": "IQMX",
-    "old": 10.4201,
-    "new": 8.4148,
-    "pct": -19.2,
-    "currency": "USD"
-   },
-   {
-    "id": "pasqal",
-    "symbol": "PSQL",
-    "old": 16.5449,
-    "new": 13.5158,
-    "pct": -18.3,
-    "currency": "USD"
-   },
-   {
-    "id": "caterpillar",
-    "symbol": "CAT",
-    "old": 945.76,
-    "new": 774.7604,
-    "pct": -18.1,
-    "currency": "USD"
-   },
-   {
-    "id": "alibaba",
-    "symbol": "BABA",
-    "old": 186.9302,
-    "new": 153.8441,
-    "pct": -17.7,
-    "currency": "USD"
-   },
-   {
-    "id": "micron",
-    "symbol": "MU",
-    "old": 1560.5652,
-    "new": 1287.3696,
-    "pct": -17.5,
-    "currency": "USD"
-   },
-   {
-    "id": "ionq",
-    "symbol": "IONQ",
-    "old": 64.0607,
-    "new": 53.4567,
-    "pct": -16.6,
-    "currency": "USD"
-   },
-   {
-    "id": "tower",
-    "symbol": "TSEM",
-    "old": 312.925,
-    "new": 262.2,
-    "pct": -16.2,
-    "currency": "USD"
-   },
-   {
-    "id": "astera",
-    "symbol": "ALAB",
-    "old": 388.3596,
-    "new": 326.3011,
-    "pct": -16.0,
-    "currency": "USD"
-   },
-   {
-    "id": "gfs",
-    "symbol": "GFS",
-    "old": 74.6818,
-    "new": 62.7273,
-    "pct": -16.0,
-    "currency": "USD"
-   },
-   {
-    "id": "oracle",
-    "symbol": "ORCL",
-    "old": 237.3644,
-    "new": 204.2527,
-    "pct": -13.9,
-    "currency": "USD"
-   },
-   {
-    "id": "ibm",
-    "symbol": "IBM",
-    "old": 243.0861,
-    "new": 276.3538,
-    "pct": 13.7,
-    "currency": "USD"
-   },
-   {
-    "id": "infleqtion",
-    "symbol": "INFQ",
-    "old": 20.4286,
-    "new": 17.875,
-    "pct": -12.5,
-    "currency": "USD"
-   },
-   {
-    "id": "lumentum",
-    "symbol": "LITE",
-    "old": 1165.0314,
-    "new": 1027.074,
-    "pct": -11.8,
-    "currency": "USD"
-   },
-   {
-    "id": "samsung",
-    "symbol": "005930.KS",
-    "old": 478905.62,
-    "new": 422388.88,
-    "pct": -11.8,
-    "currency": "KRW"
-   },
-   {
-    "id": "mp",
-    "symbol": "MP",
-    "old": 71.2353,
-    "new": 62.9375,
-    "pct": -11.6,
-    "currency": "USD"
-   },
-   {
-    "id": "cameco",
-    "symbol": "CCJ",
-    "old": 128.5042,
-    "new": 114.0361,
-    "pct": -11.3,
-    "currency": "USD"
-   },
-   {
-    "id": "formfactor",
-    "symbol": "FORM",
-    "old": 152.2222,
-    "new": 135.2,
-    "pct": -11.2,
-    "currency": "USD"
-   },
-   {
-    "id": "qci",
-    "symbol": "QUBT",
-    "old": 18.6667,
-    "new": 16.6667,
-    "pct": -10.7,
-    "currency": "USD"
-   },
-   {
-    "id": "gevernova",
-    "symbol": "GEV",
-    "old": 1223.9773,
-    "new": 1097.464,
-    "pct": -10.3,
-    "currency": "USD"
-   },
-   {
-    "id": "eaton",
-    "symbol": "ETN",
-    "old": 485.4719,
-    "new": 436.4615,
-    "pct": -10.1,
-    "currency": "USD"
-   },
-   {
-    "id": "horizonq",
-    "symbol": "HQ",
-    "old": 20.5,
-    "new": 18.5,
-    "pct": -9.8,
-    "currency": "USD"
-   },
-   {
-    "id": "corning",
-    "symbol": "GLW",
-    "old": 187.4118,
-    "new": 169.9444,
-    "pct": -9.3,
-    "currency": "USD"
-   },
-   {
-    "id": "quanta",
-    "symbol": "2382.TW",
-    "old": 430.0,
-    "new": 390.25,
-    "pct": -9.2,
-    "currency": "TWD"
-   },
-   {
-    "id": "google",
-    "symbol": "GOOGL",
-    "old": 429.1283,
-    "new": 391.7647,
-    "pct": -8.7,
-    "currency": "USD"
-   },
-   {
-    "id": "keysight",
-    "symbol": "KEYS",
-    "old": 418.0,
-    "new": 382.6667,
-    "pct": -8.5,
-    "currency": "USD"
-   },
-   {
-    "id": "sealsq",
-    "symbol": "LAES",
-    "old": 5.875,
-    "new": 6.375,
-    "pct": 8.5,
-    "currency": "USD"
-   },
-   {
-    "id": "echostar",
-    "symbol": "ECHO",
-    "old": 130.2,
-    "new": 141.1818,
-    "pct": 8.4,
-    "currency": "USD"
-   },
-   {
-    "id": "asml",
-    "symbol": "ASML",
-    "old": 2143.1804,
-    "new": 1964.3019,
-    "pct": -8.3,
-    "currency": "USD"
-   },
-   {
-    "id": "vertiv",
-    "symbol": "VRT",
-    "old": 333.0,
-    "new": 306.886,
-    "pct": -7.8,
-    "currency": "USD"
-   },
-   {
-    "id": "bwxt",
-    "symbol": "BWXT",
-    "old": 209.4444,
-    "new": 194.5093,
-    "pct": -7.1,
-    "currency": "USD"
-   },
-   {
-    "id": "core",
-    "symbol": "CNR",
-    "old": 109.5,
-    "new": 101.75,
-    "pct": -7.1,
-    "currency": "USD"
-   },
-   {
-    "id": "fcx",
-    "symbol": "FCX",
-    "old": 79.2045,
-    "new": 73.6773,
-    "pct": -7.0,
-    "currency": "USD"
-   },
-   {
-    "id": "apple",
-    "symbol": "AAPL",
-    "old": 328.3503,
-    "new": 350.3321,
-    "pct": 6.7,
-    "currency": "USD"
-   },
-   {
-    "id": "coherent",
-    "symbol": "COHR",
-    "old": 394.7901,
-    "new": 368.9601,
-    "pct": -6.5,
-    "currency": "USD"
-   },
-   {
-    "id": "microsoft",
-    "symbol": "MSFT",
-    "old": 601.7281,
-    "new": 635.3247,
-    "pct": 5.6,
-    "currency": "USD"
-   },
-   {
-    "id": "vistra",
-    "symbol": "VST",
-    "old": 208.8637,
-    "new": 198.9217,
-    "pct": -4.8,
-    "currency": "USD"
-   },
-   {
-    "id": "broadcom",
-    "symbol": "AVGO",
-    "old": 527.5915,
-    "new": 502.0651,
-    "pct": -4.8,
-    "currency": "USD"
-   },
-   {
-    "id": "wistron",
-    "symbol": "3231.TW",
-    "old": 276.5625,
-    "new": 287.1177,
-    "pct": 3.8,
-    "currency": "TWD"
-   },
-   {
-    "id": "skhynix",
-    "symbol": "SKHY",
-    "old": 247.0,
-    "new": 238.1429,
-    "pct": -3.6,
-    "currency": "USD"
-   },
-   {
-    "id": "schneider",
-    "symbol": "SU.PA",
-    "old": 326.5545,
-    "new": 315.1804,
-    "pct": -3.5,
-    "currency": "EUR"
-   },
-   {
-    "id": "foxconn",
-    "symbol": "2317.TW",
-    "old": 347.45,
-    "new": 337.4,
-    "pct": -2.9,
-    "currency": "TWD"
-   },
-   {
-    "id": "southern",
-    "symbol": "SO",
-    "old": 96.05,
-    "new": 98.75,
-    "pct": 2.8,
-    "currency": "USD"
-   },
-   {
-    "id": "arista",
-    "symbol": "ANET",
-    "old": 243.5865,
-    "new": 249.6466,
-    "pct": 2.5,
-    "currency": "USD"
-   },
-   {
-    "id": "williams",
-    "symbol": "WMB",
-    "old": 85.25,
-    "new": 87.3333,
-    "pct": 2.4,
-    "currency": "USD"
-   },
-   {
-    "id": "eqt",
-    "symbol": "EQT",
-    "old": 66.4444,
-    "new": 64.9583,
-    "pct": -2.2,
-    "currency": "USD"
-   },
-   {
-    "id": "entergy",
-    "symbol": "ETR",
-    "old": 120.2381,
-    "new": 122.9048,
-    "pct": 2.2,
-    "currency": "USD"
-   },
-   {
-    "id": "sols",
-    "symbol": "SOLS",
-    "old": 79.0,
-    "new": 80.6,
-    "pct": 2.0,
-    "currency": "USD"
-   },
-   {
-    "id": "talen",
-    "symbol": "TLN",
-    "old": 457.0556,
-    "new": 464.4,
-    "pct": 1.6,
-    "currency": "USD"
-   },
-   {
-    "id": "tesla",
-    "symbol": "TSLA",
-    "old": 401.3951,
-    "new": 407.3733,
-    "pct": 1.5,
-    "currency": "USD"
-   },
-   {
-    "id": "amazon",
-    "symbol": "AMZN",
-    "old": 331.7243,
-    "new": 327.2036,
-    "pct": -1.4,
-    "currency": "USD"
-   },
-   {
-    "id": "tsmc",
-    "symbol": "TSM",
-    "old": 584.3929,
-    "new": 592.093,
-    "pct": 1.3,
-    "currency": "USD"
-   },
-   {
-    "id": "constellation",
-    "symbol": "CEG",
-    "old": 338.2109,
-    "new": 334.4517,
-    "pct": -1.1,
-    "currency": "USD"
-   },
-   {
-    "id": "spacex",
-    "symbol": "SPCX",
-    "old": 255.0588,
-    "new": 252.233,
-    "pct": -1.1,
-    "currency": "USD"
-   }
-  ],
-  "ratings": [
-   {
-    "id": "bhp",
-    "symbol": "BHP",
-    "old": "Hold",
-    "new": "Buy"
-   },
-   {
-    "id": "sols",
-    "symbol": "SOLS",
-    "old": "Strong Buy",
-    "new": "Buy"
-   },
-   {
-    "id": "talen",
-    "symbol": "TLN",
-    "old": "Buy",
-    "new": "Strong Buy"
-   },
-   {
-    "id": "nvidia",
-    "symbol": "NVDA",
-    "old": "Strong Buy",
-    "new": "Buy"
-   },
-   {
-    "id": "peabody",
-    "symbol": "BTU",
-    "old": "Buy",
-    "new": "Strong Buy"
-   },
-   {
-    "id": "oracle",
-    "symbol": "ORCL",
-    "old": "Buy",
-    "new": "Strong Buy"
-   },
-   {
-    "id": "coherent",
-    "symbol": "COHR",
-    "old": "Buy",
-    "new": "Strong Buy"
-   },
-   {
-    "id": "corning",
-    "symbol": "GLW",
-    "old": "Buy",
-    "new": "Strong Buy"
-   },
-   {
-    "id": "foxconn",
-    "symbol": "2317.TW",
-    "old": "Buy",
-    "new": "Strong Buy"
-   },
-   {
-    "id": "xanadu",
-    "symbol": "XNDU",
-    "old": "Buy",
-    "new": "Strong Buy"
-   },
-   {
-    "id": "btq",
-    "symbol": "BTQ",
-    "old": "Strong Buy",
-    "new": "Buy"
-   }
-  ]
+  "prev_asof": "2026-12-23",
+  "prev_asof_label": "Dec 23, 2026, 9:21am Pacific",
+  "targets": [],
+  "ratings": []
  },
  "failed": []
 }
